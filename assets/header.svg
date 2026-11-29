@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">Darius Tokam</title>
+  <desc id="desc">Open source: AI agents, interfaces, and developer tools. Graphite and mint typographic banner.</desc>
+  <defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#263730" stroke-width="1"/></pattern></defs>
+  <rect width="1280" height="360" rx="20" fill="#121c18"/>
+  <rect x="856" y="1" width="423" height="358" rx="20" fill="url(#grid)"/>
+  <path d="M856 0V360" stroke="#31443b"/>
+  <circle cx="62" cy="53" r="6" fill="#b7e9c4"/>
+  <text x="82" y="60" font-family="Consolas, 'Liberation Mono', monospace" font-size="19" letter-spacing="3" fill="#b7e9c4">DARIUS-TOKAM / OPEN SOURCE</text>
+  <text x="54" y="177" font-family="Georgia, 'DejaVu Serif', serif" font-size="94" letter-spacing="-4" fill="#f7f3e9">Darius <tspan fill="#b7e9c4">Tokam.</tspan></text>
+  <text x="59" y="231" font-family="Consolas, 'Liberation Mono', monospace" font-size="24" fill="#d0d9d3">AI agents. Interfaces. Developer tools.</text>
+  <path d="M59 279H801" stroke="#3a4c42"/>
+  <text x="59" y="315" font-family="Consolas, 'Liberation Mono', monospace" font-size="18" letter-spacing="2" fill="#9fb1a5">BUILD / SHARE / IMPROVE</text>
+  <rect x="918" y="74" width="292" height="209" rx="16" fill="#17261e" stroke="#597762"/>
+  <path d="M918 112H1210" stroke="#597762"/>
+  <circle cx="939" cy="93" r="4" fill="#e7ac76"/><circle cx="956" cy="93" r="4" fill="#779080"/><circle cx="973" cy="93" r="4" fill="#779080"/>
+  <path d="M968 157L1008 190L968 223" fill="none" stroke="#b7e9c4" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M1040 224H1122" stroke="#b7e9c4" stroke-width="12"/>
+  <rect x="1166" y="248" width="60" height="60" rx="14" fill="#e7ac76"/>
+  <path d="M1184 278H1208M1196 266V290" stroke="#17261e" stroke-width="4"/>
+</svg>
