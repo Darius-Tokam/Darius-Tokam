@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-labelledby="title desc">
+  <title id="title">superSkill: clarify before building</title>
+  <desc id="desc">Workflow diagram: your idea, rounds of questions, then a shared plan.</desc>
+  <rect width="1200" height="230" rx="16" fill="#f5f1e7"/>
+  <text x="34" y="42" font-family="Consolas, monospace" font-size="17" letter-spacing="2" fill="#506356">SUPERSKILL / WORKFLOW</text>
+  <g font-family="Georgia, 'DejaVu Serif', serif" font-size="34">
+    <rect x="34" y="69" width="314" height="120" rx="10" fill="#e8e6db"/>
+    <text x="61" y="115" font-family="Consolas, monospace" font-size="17" fill="#506356">01 / START</text>
+    <text x="61" y="160" fill="#1b2c21">Your idea</text>
+    <rect x="442" y="69" width="314" height="120" rx="10" fill="#1b3929"/>
+    <text x="469" y="115" font-family="Consolas, monospace" font-size="17" fill="#b7e9c4">02 / CLARIFY</text>
+    <text x="469" y="160" fill="#f5f1e7">Questions</text>
+    <rect x="850" y="69" width="316" height="120" rx="10" fill="#e2e9dd"/>
+    <text x="877" y="115" font-family="Consolas, monospace" font-size="17" fill="#506356">03 / AGREE</text>
+    <text x="877" y="160" fill="#1b2c21">Shared plan</text>
+  </g>
+  <g fill="none" stroke="#52715b" stroke-width="3"><path d="M368 130H420M408 118L420 130L408 142"/><path d="M777 130H828M816 118L828 130L816 142"/></g>
+</svg>
