@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Darius Tokam: AI agents, interfaces, and developer tools" width="100%">
+  <img src="assets/header.svg?v=arivex-1" alt="Darius Tokam: AI agents, interfaces, and developer tools" width="100%">
 </p>
 
 <p align="center">
@@ -38,7 +38,7 @@ MascotForge lets you design an animated mascot, connect its states to your agent
 Skills for clarifying a request through rounds of questions, sharpening a coding prompt, and removing filler from generated text. I adapt and package them for coding agents, with [credits to the original authors](https://github.com/Darius-Tokam/superSkill#credits).
 
 <a href="https://github.com/Darius-Tokam/superSkill">
-  <img src="assets/superskill-workflow.svg" alt="superSkill workflow: your idea, questions, then a shared plan" width="100%">
+  <img src="assets/superskill-workflow.svg?v=arivex-1" alt="superSkill workflow: your idea, questions, then a shared plan" width="100%">
 </a>
 
 <details>
@@ -66,7 +66,7 @@ Claude Code plugins and n8n workflows for tasks such as reviewing a branch, inve
 Start with [pr-squad](https://github.com/Darius-Tokam/ai-packs/tree/main/claude/pr-squad): eight review roles cover secrets, dependencies, migrations, scope, tests, bugs, queries, and the PR description.
 
 <a href="https://github.com/Darius-Tokam/ai-packs/tree/main/claude/pr-squad">
-  <img src="assets/ai-packs-workflow.svg" alt="pr-squad workflow: your branch, eight review roles, then a GO, FIX FIRST, or STOP verdict" width="100%">
+  <img src="assets/ai-packs-workflow.svg?v=arivex-1" alt="pr-squad workflow: your branch, eight review roles, then a GO, FIX FIRST, or STOP verdict" width="100%">
 </a>
 
 <details>
