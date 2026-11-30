@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Darius Tokam : agents IA, interfaces et outils pour développeurs" width="100%">
+  <img src="assets/header.svg?v=arivex-1" alt="Darius Tokam : agents IA, interfaces et outils pour développeurs" width="100%">
 </p>
 
 <p align="center">
@@ -38,7 +38,7 @@ MascotForge permet de concevoir une mascotte animée, de relier ses états à to
 Des skills pour clarifier une demande par rounds de questions, préciser un prompt de code et retirer le remplissage des textes générés. Je les adapte et les regroupe pour les agents de code, avec les [crédits aux auteurs d'origine](https://github.com/Darius-Tokam/superSkill#crédits).
 
 <a href="https://github.com/Darius-Tokam/superSkill">
-  <img src="assets/superskill-workflow.svg" alt="Méthode superSkill : ton idée, des questions, puis un plan validé ensemble" width="100%">
+  <img src="assets/superskill-workflow.svg?v=arivex-1" alt="Méthode superSkill : ton idée, des questions, puis un plan validé ensemble" width="100%">
 </a>
 
 <details>
@@ -66,7 +66,7 @@ Des plugins Claude Code et des workflows n8n pour relire une branche, rechercher
 Commence par [pr-squad](https://github.com/Darius-Tokam/ai-packs/tree/main/claude/pr-squad) : huit rôles de revue couvrent les secrets, les dépendances, les migrations, le périmètre, les tests, les bugs, les requêtes et la description de PR.
 
 <a href="https://github.com/Darius-Tokam/ai-packs/tree/main/claude/pr-squad">
-  <img src="assets/ai-packs-workflow.svg" alt="Méthode pr-squad : ta branche, huit rôles de revue, puis un verdict GO, FIX FIRST ou STOP" width="100%">
+  <img src="assets/ai-packs-workflow.svg?v=arivex-1" alt="Méthode pr-squad : ta branche, huit rôles de revue, puis un verdict GO, FIX FIRST ou STOP" width="100%">
 </a>
 
 <details>
