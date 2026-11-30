@@ -1,16 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-labelledby="title desc">
   <title id="title">ai-packs: pr-squad review workflow</title>
   <desc id="desc">A branch goes through eight review roles, producing a GO, FIX FIRST, or STOP verdict.</desc>
-  <rect width="1200" height="230" rx="16" fill="#18221d"/>
-  <text x="34" y="42" font-family="Consolas, monospace" font-size="17" letter-spacing="2" fill="#b0c1b5">AI-PACKS / PR-SQUAD WORKFLOW</text>
-  <rect x="34" y="69" width="264" height="120" rx="10" fill="#24362b"/>
-  <text x="61" y="115" font-family="Consolas, monospace" font-size="17" fill="#b7e9c4">01 / INPUT</text>
-  <text x="61" y="160" font-family="Georgia, 'DejaVu Serif', serif" font-size="34" fill="#f5f1e7">Your branch</text>
-  <rect x="392" y="69" width="364" height="120" rx="10" fill="#b7e9c4"/>
-  <text x="419" y="115" font-family="Consolas, monospace" font-size="17" fill="#294c35">02 / REVIEW</text>
-  <text x="419" y="160" font-family="Georgia, 'DejaVu Serif', serif" font-size="34" fill="#172e20">8 review roles</text>
-  <rect x="850" y="69" width="316" height="120" rx="10" fill="#24362b"/>
-  <text x="877" y="115" font-family="Consolas, monospace" font-size="17" fill="#b7e9c4">03 / VERDICT</text>
-  <text x="877" y="158" font-family="Consolas, monospace" font-size="23" fill="#f5f1e7">GO / FIX FIRST / STOP</text>
-  <g fill="none" stroke="#839e8c" stroke-width="3"><path d="M318 130H370M358 118L370 130L358 142"/><path d="M777 130H828M816 118L828 130L816 142"/></g>
+  <defs><linearGradient id="arivex-accent" x1="0%" y1="0%" x2="100%" y2="18%"><stop offset="0%" stop-color="#e6b8b5"/><stop offset="48%" stop-color="#d0bbdf"/><stop offset="100%" stop-color="#bea7ee"/></linearGradient></defs>
+  <rect width="1200" height="230" rx="16" fill="#08090b"/>
+  <text x="34" y="42" font-family="Consolas, monospace" font-size="17" letter-spacing="2" fill="#aaa6b7">AI-PACKS / PR-SQUAD WORKFLOW</text>
+  <rect x="34" y="69" width="264" height="120" rx="10" fill="#1c1d26"/>
+  <text x="61" y="115" font-family="Consolas, monospace" font-size="17" fill="#bea7ee">01 / INPUT</text>
+  <text x="61" y="160" font-family="Georgia, 'DejaVu Serif', serif" font-size="34" fill="#f6f5f9">Your branch</text>
+  <rect x="392" y="69" width="364" height="120" rx="10" fill="url(#arivex-accent)"/>
+  <text x="419" y="115" font-family="Consolas, monospace" font-size="17" fill="#3d4152">02 / REVIEW</text>
+  <text x="419" y="160" font-family="Georgia, 'DejaVu Serif', serif" font-size="34" fill="#11121b">8 review roles</text>
+  <rect x="850" y="69" width="316" height="120" rx="10" fill="#1c1d26"/>
+  <text x="877" y="115" font-family="Consolas, monospace" font-size="17" fill="#bea7ee">03 / VERDICT</text>
+  <text x="877" y="158" font-family="Consolas, monospace" font-size="23" fill="#f6f5f9">GO / FIX FIRST / STOP</text>
+  <g fill="none" stroke="#aaa6b7" stroke-width="3"><path d="M318 130H370M358 118L370 130L358 142"/><path d="M777 130H828M816 118L828 130L816 142"/></g>
 </svg>
